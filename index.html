@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+   
+    <title>Parallax</title>
+    <style type="text/css">
+
+        /* Configuração padrão da página*/
+
+        body, html{
+            margin: 0;
+            font: 16px "Lato", sans-serif;
+            color:#777;
+            height: 100%;
+        }
+
+        .conteudo{
+            color:#777;
+            background-color: white;
+            text-align: justify;
+            padding: 50px 80px;
+        }
+
+        h3{
+            text-transform: uppercase;
+            color:#111;
+            text-align: center;
+        }
+
+        p{
+            margin-bottom: 20px;
+        }
+
+        /* Efeito Parallax*/
+
+        .caixa1, .caixa2, .caixa3, .caixa4{
+            position: relative;
+            height: 100%;
+            opacity: 0.7;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .caixa1{
+            background-image: url(Imagens/imagem1.jpg);
+        }
+
+        .caixa2{
+            background-image: url(Imagens/imagem2.jpg);
+        }
+
+        .caixa3{
+            background-image: url(Imagens/imagem3.jpg);
+        }
+
+        .caixa4{
+            background-image: url(Imagens/imagem4.jpg);
+        }
+
+        .conteudo-titulo{
+            position: absolute;
+            left: 0%;
+            top:45%;
+            width: 100%;
+            text-align: center;
+
+        }
+
+        .conteudo-titulo span.titulo{
+            background-color: #111;
+            padding: 18px;
+            font-size: 25px;
+            letter-spacing: 5px;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <div class="caixa1">
+        <div class="conteudo-titulo">
+           <span class="titulo">PASSEIO DE BALÕES</span>
+        </div>
+    </div>
+
+    <div class="conteudo">
+       <h3>Parallax</h3>
+       <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do et quasi architecto beatae vitae But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.
+       </p>
+       <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do et quasi architecto beatae vitae But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.
+       </p>
+    </div>
+
+    <div class="caixa2">
+        <div class="conteudo-titulo">
+           <span class="titulo">Pegando a estrada</span>
+        </div>
+    </div>
+
+    <div class="conteudo">
+       <h3>Parallax</h3>
+       <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do et quasi architecto beatae vitae But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.
+       </p>
+       <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do et quasi architecto beatae vitae But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally encounter consequences At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.
+       </p>
+    </div>
+
+    <div class="caixa3">
+        <div class="conteudo-titulo">
+           <span class="titulo">Pôr do sol</span>
+        </div>
+    </div>
+
+    <div class="caixa4">
+        <div class="conteudo-titulo">
+           <span class="titulo">Montanhas</span>
+        </div>
+    </div>
+
+</body>
+</html>
